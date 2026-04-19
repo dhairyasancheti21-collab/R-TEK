@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>R-TEK Admin Panel</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body class="admin-body">
+    <div class="admin-container">
+        <header class="admin-header">
+            <h1><i class="fas fa-cog"></i> R-TEK Admin Panel</h1>
+            <a href="index.html" class="view-site-btn">View Website</a>
+        </header>
+
+        <div class="admin-content">
+            <div class="admin-section">
+                <h2><i class="fas fa-box"></i> Manage Products</h2>
+                <button id="add-product-btn" class="add-btn"><i class="fas fa-plus"></i> Add New Product</button>
+                <div id="products-list" class="products-list"></div>
+            </div>
+
+            <div class="admin-section">
+                <h2><i class="fas fa-address-book"></i> Contact Information</h2>
+                <div id="contact-form">
+                    <input type="text" id="address" placeholder="Address">
+                    <input type="tel" id="phone" placeholder="Phone Number">
+                    <input type="email" id="email" placeholder="Email">
+                    <button id="save-contact-btn" class="save-btn">Save Contact Info</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="product-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h3 id="modal-title">Add New Product</h3>
+            <form id="product-form">
+                <input type="hidden" id="product-id">
+                <input type="text" id="product-name" placeholder="Product Name" required>
+                <input type="text" id="product-code" placeholder="Product Code" required>
+                <input type="number" id="product-price" placeholder="Price (₹)" step="0.01" required>
+                <textarea id="product-desc" placeholder="Description" rows="4" required></textarea>
+                <input type="text" id="product-image" placeholder="Image URL (optional)">
+                <button type="submit" class="save-btn">Save Product</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
